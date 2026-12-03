@@ -31,4 +31,4 @@ Claude Code plugins I build at Byterive, shared through one marketplace, [Byteri
 - Book a call: [calendly.com/byterive/30min](https://calendly.com/byterive/30min?utm_source=github&utm_medium=profile&utm_campaign=evergreen&utm_content=personal)
 - LinkedIn: [linkedin.com/in/junaidrao](https://www.linkedin.com/in/junaidrao/)
 
-<sub>NetSuite is a registered trademark of Oracle and/or its affiliates; Celigo, Boomi and Unity are trademarks of their owners. Byterive plugins are an independent project, not affiliated with or endorsed by Anthropic.</sub>
+<sub>NetSuite is a registered trademark of Oracle and/or its affiliates; Celigo and Unity are trademarks of their owners. Byterive plugins are an independent project, not affiliated with or endorsed by Anthropic.</sub>
