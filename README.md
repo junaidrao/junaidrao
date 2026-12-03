@@ -8,7 +8,7 @@ I have built or worked on 900+ SuiteScript files across 35+ clients, over 6+ yea
 
 - **SuiteScript 2.1 migration.** Audit, risk ranking, rewrite, sandbox testing and staged release.
 - **NetSuite development.** User events, Suitelets, Map/Reduce, RESTlets and SuiteQL.
-- **Integrations.** Celigo and Boomi flows, EDI flows on Celigo (X12 and EDIFACT), and CRM and storefront sync.
+- **Integrations.** Celigo flows, EDI flows on Celigo (X12 and EDIFACT), and CRM and storefront sync.
 - **Backend services.** Go, Node.js and Python, for the jobs a connector can't do.
 
 Client code stays private. What I publish here is written from scratch.
